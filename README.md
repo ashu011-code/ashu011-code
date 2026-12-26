@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=230&section=header&text=Ashutosh%20Jha&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=IT%20Support%20%26%20Network%20Operations%20%7C%20B.Tech%20CSE%20(AI%2FML)&descAlignY=58&descSize=18" alt="Ashutosh Jha banner" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=230&section=header&text=Ashutosh%20Jha&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=IT%20Support%20and%20Network%20Operations%20%7C%20B.Tech%20CSE%20(AI%2FML)&descAlignY=58&descSize=18" alt="Ashutosh Jha banner" width="100%" />
 </p>
 
 <p align="center">
@@ -65,8 +65,8 @@ Hi, I'm **Ashutosh Jha**, a **B.Tech CSE (AI/ML)** graduate based in **Dhanbad, 
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=ashu011-code&show_icons=true&theme=tokyonight&hide_border=true" alt="Ashutosh's GitHub stats" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ashu011-code&layout=compact&theme=tokyonight&hide_border=true" alt="Most used languages" height="165" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=ashu011-code&theme=tokyonight" alt="Ashutosh's GitHub stats" height="165" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=ashu011-code&theme=tokyonight" alt="Most used languages" height="165" />
 </p>
 
 <p align="center">
